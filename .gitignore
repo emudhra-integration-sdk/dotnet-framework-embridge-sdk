@@ -1,0 +1,28 @@
+# Build output
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet packages (restore with: nuget restore or msbuild /t:Restore)
+packages/
+*.nupkg
+
+# Proprietary DLL — obtain from eMudhra and place in lib/
+lib/*.dll
+lib/*.pdb
+
+# License files — these are customer-specific and must not be committed
+*.lic
+
+# Log output
+Logs/
+*.log
+
+# Temporary files created during signing
+*.tmp
